@@ -106,29 +106,18 @@ window.WISHLIST_DATA = {
       style: "peach",
       symbol: "puzzle",
     },
-    {
-      number: "09",
-      title: "Knives & Kitchenware",
-      description:
-        "High-quality knives, cutting boards, and other kitchen essentials. Practical items are preferred.",
-      examples: ["Knives", "Cutting boards", "Kitchen gadgets"],
-      category: "Kitchen",
-      style: "sage",
-      symbol: "knife",
-    },
+    // {
+    //   number: "09",
+    //   title: "Knives & Kitchenware",
+    //   description:
+    //     "High-quality knives, cutting boards, and other kitchen essentials. Practical items are preferred.",
+    //   examples: ["Knives", "Cutting boards", "Kitchen gadgets"],
+    //   category: "Kitchen",
+    //   style: "sage",
+    //   symbol: "knife",
+    // },
   ],
   items: [
-    {
-      id: "bgg-233078",
-      name: "Twilight Imperium: Fourth Edition",
-      category: "Board games",
-      price: 374.99,
-      stars: 3,
-      note: "",
-      url: "https://boardgamegeek.com/boardgame/233078/twilight-imperium-fourth-edition",
-      image:
-        "https://cf.geekdo-images.com/_Ppn5lssO5OaildSE-FgFA__micro@2x/img/ulI7-HTGVOo04t4x0I49cqJA_dU=/fit-in/128x128/filters:strip_icc()/pic3727516.jpg",
-    },
     {
       id: "bgg-180263",
       name: "The 7th Continent",
@@ -139,17 +128,6 @@ window.WISHLIST_DATA = {
       url: "https://boardgamegeek.com/boardgame/180263/the-7th-continent",
       image:
         "https://cf.geekdo-images.com/OYne8uBCHv5oEgRfpOrV0A__micro@2x/img/rsRGjZhGUvVINumo18BWsz1vcMg=/fit-in/128x128/filters:strip_icc()/pic2648303.jpg",
-    },
-    {
-      id: "bgg-315895",
-      name: "Twilight Imperium: Fourth Edition – Prophecy of Kings",
-      category: "Board games",
-      price: 259.99,
-      stars: 2,
-      note: "Expansion",
-      url: "https://boardgamegeek.com/boardgameexpansion/315895/twilight-imperium-fourth-edition-prophecy-of-kings",
-      image:
-        "https://cf.geekdo-images.com/NF_ckJ2AJc7V2Cma007uug__micro@2x/img/1yUv_1dvOMWzPP2fSoXALOQ2Sqg=/fit-in/128x128/filters:strip_icc()/pic9042042.jpg",
     },
     {
       id: "bgg-358661",
