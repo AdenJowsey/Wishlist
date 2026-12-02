@@ -105,17 +105,7 @@ window.WISHLIST_DATA = {
       category: "Hobbies & games",
       style: "peach",
       symbol: "puzzle",
-    },
-    // {
-    //   number: "09",
-    //   title: "Knives & Kitchenware",
-    //   description:
-    //     "High-quality knives, cutting boards, and other kitchen essentials. Practical items are preferred.",
-    //   examples: ["Knives", "Cutting boards", "Kitchen gadgets"],
-    //   category: "Kitchen",
-    //   style: "sage",
-    //   symbol: "knife",
-    // },
+    }
   ],
   items: [
     {
@@ -369,17 +359,6 @@ window.WISHLIST_DATA = {
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173220/header.jpg?t=1722893835",
     },
     {
-      id: "steam-1016800",
-      name: "Chernobylite Complete Edition",
-      category: "Video games",
-      price: 43.59,
-      stars: 1,
-      note: "",
-      url: "https://store.steampowered.com/app/1016800/Chernobylite_Complete_Edition",
-      image:
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1016800/header.jpg?t=1741257112",
-    },
-    {
       id: "steam-1385380",
       name: "Across the Obelisk",
       category: "Video games",
@@ -424,17 +403,6 @@ window.WISHLIST_DATA = {
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1256230/header.jpg?t=1709755107",
     },
     {
-      id: "steam-920210",
-      name: "LEGO® Star Wars™: The Skywalker Saga",
-      category: "Video games",
-      price: 74.95,
-      stars: 2,
-      note: "",
-      url: "https://store.steampowered.com/app/920210/LEGO_Star_Wars_The_Skywalker_Saga",
-      image:
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1793839537",
-    },
-    {
       id: "steam-799600",
       name: "Cosmoteer: Starship Architect & Commander",
       category: "Video games",
@@ -444,17 +412,6 @@ window.WISHLIST_DATA = {
       url: "https://store.steampowered.com/app/799600/Cosmoteer_Starship_Architect_Commander",
       image:
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/799600/header.jpg?t=1793410778",
-    },
-    {
-      id: "steam-1693980",
-      name: "Dead Space",
-      category: "Video games",
-      price: 99.95,
-      stars: 2,
-      note: "",
-      url: "https://store.steampowered.com/app/1693980/Dead_Space",
-      image:
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1693980/header.jpg?t=1777396576",
     },
     {
       id: "steam-553540",
@@ -532,17 +489,6 @@ window.WISHLIST_DATA = {
       url: "https://store.steampowered.com/app/2742830/Monster_Train_2",
       image:
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2742830/header.jpg?t=1793192380",
-    },
-    {
-      id: "steam-2272360",
-      name: "Warhammer 40,000: Dawn of War IV",
-      category: "Video games",
-      price: 104.95,
-      stars: 3,
-      note: "Pre-purchase",
-      url: "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV",
-      image:
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1793946854",
     },
     {
       id: "steam-1145350",
