@@ -359,17 +359,6 @@ window.WISHLIST_DATA = {
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1173220/header.jpg?t=1722893835",
     },
     {
-      id: "steam-1385380",
-      name: "Across the Obelisk",
-      category: "Video games",
-      price: 31.99,
-      stars: 2,
-      note: "",
-      url: "https://store.steampowered.com/app/1385380/Across_the_Obelisk",
-      image:
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1385380/header.jpg?t=1790078458",
-    },
-    {
       id: "steam-1029780",
       name: "Going Medieval",
       category: "Video games",
@@ -414,17 +403,6 @@ window.WISHLIST_DATA = {
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/799600/header.jpg?t=1793410778",
     },
     {
-      id: "steam-553540",
-      name: "Phantom Brigade",
-      category: "Video games",
-      price: 43.59,
-      stars: 3,
-      note: "",
-      url: "https://store.steampowered.com/app/553540/Phantom_Brigade",
-      image:
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553540/eec49dc9fea0d95e8e161bea0dca19eaba078649/header.jpg?t=1791916831",
-    },
-    {
       id: "steam-941460",
       name: "Death Trash",
       category: "Video games",
@@ -456,17 +434,6 @@ window.WISHLIST_DATA = {
       url: "https://store.steampowered.com/app/3710600/Warhammer_40000_Dark_Heresy",
       image:
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3710600/c9cff4a2e091c0590909762a6d4296eeee5859a1/header.jpg?t=1793624257",
-    },
-    {
-      id: "steam-2555420",
-      name: "Age of Empires II: Definitive Edition - The Mountain Royals",
-      category: "Video games",
-      price: 24.95,
-      stars: 1,
-      note: "DLC for Age of Empires II: Definitive Edition",
-      url: "https://store.steampowered.com/app/2555420/Age_of_Empires_II_Definitive_Edition_The_Mountain_Royals",
-      image:
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2555420/header.jpg?t=1779956616",
     },
     {
       id: "steam-2059170",
@@ -566,17 +533,6 @@ window.WISHLIST_DATA = {
       url: "https://www.numberoneshoesandhannahs.co.nz/hush-puppies-sawyer-ii-mens-slip-on-shoes-sawyer-ii-hp-shoes-black",
       image:
         "https://www.numberoneshoesandhannahs.co.nz/content/products/hush-puppies-sawyer-ii-mens-slip-on-shoes-black-image02-sawyer-ii-hp-shoes.jpg",
-    },
-            {
-      id: "shoes-2",
-      name: "Sawyer III",
-      category: "Shoes",
-      price: 229.99,
-      stars: 2,
-      note: "",
-      url: "https://www.numberoneshoesandhannahs.co.nz/hush-puppies-sawyer-iii-mens-slip-on-shoes-sawyer-iii-hp-shoes-brown",
-      image:
-        "https://www.numberoneshoesandhannahs.co.nz/content/products/hush-puppies-sawyer-iii-mens-slip-on-shoes-brown-image02-sawyer-iii-hp-shoes.jpg",
-    },
+    }
   ],
 };
